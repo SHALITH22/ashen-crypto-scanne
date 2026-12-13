@@ -12,18 +12,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "DOGEUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T17:26:27.401871",
-    "vwap_distance_pct": -1.9287,
-    "confirm_distance_pct": -0.4595,
-    "atr_pct": 1.6934,
-    "structure_distance_pct": 4.8687,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "LTCUSDT",
     "timeframe": "1d",
     "bias": "bearish",
@@ -60,18 +48,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "AVNTUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T17:26:27.401871",
-    "vwap_distance_pct": -6.1842,
-    "confirm_distance_pct": -5.2048,
-    "atr_pct": 1.7247,
-    "structure_distance_pct": 7.6433,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "1INCHUSDT",
     "timeframe": "1d",
     "bias": "bearish",
@@ -84,30 +60,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "GRTUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T17:26:27.401871",
-    "vwap_distance_pct": -2.8339,
-    "confirm_distance_pct": -1.2922,
-    "atr_pct": 1.9332,
-    "structure_distance_pct": 4.023,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "WLFIUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T17:26:27.401871",
-    "vwap_distance_pct": -2.1186,
-    "confirm_distance_pct": -0.9331,
-    "atr_pct": 1.5502,
-    "structure_distance_pct": 3.9861,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "GALAUSDT",
     "timeframe": "1d",
     "bias": "bearish",
@@ -117,30 +69,6 @@
     "confirm_distance_pct": -37.0549,
     "atr_pct": 5.7015,
     "structure_distance_pct": 2.2341,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ONTUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T17:26:27.401871",
-    "vwap_distance_pct": 1.0624,
-    "confirm_distance_pct": 4.3753,
-    "atr_pct": 2.4821,
-    "structure_distance_pct": 11.2199,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "KAVAUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -3.8174,
-    "confirm_distance_pct": -4.5068,
-    "atr_pct": 2.0073,
-    "structure_distance_pct": 9.936,
     "htf_trend_matches_bias": true
   },
   {
@@ -169,18 +97,6 @@
   },
   {
     "symbol": "BTCUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 2.9512,
-    "confirm_distance_pct": 3.289,
-    "atr_pct": 1.2658,
-    "structure_distance_pct": 2.3687,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BTCUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -201,18 +117,6 @@
     "confirm_distance_pct": -26.2386,
     "atr_pct": 10.7659,
     "structure_distance_pct": 8.8358,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BNBUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 1.1718,
-    "confirm_distance_pct": 1.4591,
-    "atr_pct": 1.072,
-    "structure_distance_pct": 4.4672,
     "htf_trend_matches_bias": true
   },
   {
@@ -241,18 +145,6 @@
   },
   {
     "symbol": "ARBUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 6.6574,
-    "confirm_distance_pct": 4.2788,
-    "atr_pct": 2.8174,
-    "structure_distance_pct": 13.2584,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ARBUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -273,18 +165,6 @@
     "confirm_distance_pct": -13.6664,
     "atr_pct": 6.4282,
     "structure_distance_pct": 20.7865,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ADAUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -1.3598,
-    "confirm_distance_pct": -0.7909,
-    "atr_pct": 2.3074,
-    "structure_distance_pct": 14.1182,
     "htf_trend_matches_bias": true
   },
   {
@@ -313,18 +193,6 @@
   },
   {
     "symbol": "LTCUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 3.8203,
-    "confirm_distance_pct": 2.5111,
-    "atr_pct": 1.5271,
-    "structure_distance_pct": 2.2611,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "LTCUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "win",
@@ -345,18 +213,6 @@
     "confirm_distance_pct": -51.5644,
     "atr_pct": 16.8778,
     "structure_distance_pct": 10.5754,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "CRVUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 4.7637,
-    "confirm_distance_pct": 2.672,
-    "atr_pct": 2.903,
-    "structure_distance_pct": 13.4045,
     "htf_trend_matches_bias": true
   },
   {
@@ -385,18 +241,6 @@
   },
   {
     "symbol": "POLUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 10.1218,
-    "confirm_distance_pct": 10.693,
-    "atr_pct": 1.5411,
-    "structure_distance_pct": 2.4038,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "POLUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -421,18 +265,6 @@
   },
   {
     "symbol": "APEUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 1.3866,
-    "confirm_distance_pct": 3.3816,
-    "atr_pct": 2.954,
-    "structure_distance_pct": 12.9853,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "APEUSDT",
     "timeframe": "1d",
     "bias": "bullish",
     "status": "win",
@@ -441,18 +273,6 @@
     "confirm_distance_pct": 12.3522,
     "atr_pct": 6.6041,
     "structure_distance_pct": 79.2428,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ZILUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -1.486,
-    "confirm_distance_pct": -2.2141,
-    "atr_pct": 2.63,
-    "structure_distance_pct": 6.4189,
     "htf_trend_matches_bias": true
   },
   {
@@ -477,18 +297,6 @@
     "confirm_distance_pct": -24.3452,
     "atr_pct": 9.4669,
     "structure_distance_pct": 6.734,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "COMPUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 5.2909,
-    "confirm_distance_pct": 5.1804,
-    "atr_pct": 1.5678,
-    "structure_distance_pct": 2.042,
     "htf_trend_matches_bias": true
   },
   {
@@ -540,18 +348,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "XRPUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 0.1425,
-    "confirm_distance_pct": 1.0621,
-    "atr_pct": 1.5279,
-    "structure_distance_pct": 8.315,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "AVAXUSDT",
     "timeframe": "8h",
     "bias": "bullish",
@@ -564,30 +360,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "NEARUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 7.4285,
-    "confirm_distance_pct": 6.3085,
-    "atr_pct": 2.4216,
-    "structure_distance_pct": 2.9183,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "TLMUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -35.8852,
-    "confirm_distance_pct": -35.8852,
-    "atr_pct": 5.3541,
-    "structure_distance_pct": 70.5189,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "TLMUSDT",
     "timeframe": "8h",
     "bias": "bearish",
@@ -597,18 +369,6 @@
     "confirm_distance_pct": -34.3653,
     "atr_pct": 10.0386,
     "structure_distance_pct": 70.5189,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "SOLUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 0.1416,
-    "confirm_distance_pct": 0.9727,
-    "atr_pct": 1.853,
-    "structure_distance_pct": 11.1361,
     "htf_trend_matches_bias": true
   },
   {
@@ -637,18 +397,6 @@
   },
   {
     "symbol": "ONDOUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 14.2228,
-    "confirm_distance_pct": 10.7954,
-    "atr_pct": 4.4492,
-    "structure_distance_pct": 4.6655,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ONDOUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -661,18 +409,6 @@
   },
   {
     "symbol": "INJUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 6.2758,
-    "confirm_distance_pct": 7.5345,
-    "atr_pct": 2.1013,
-    "structure_distance_pct": 4.1,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "INJUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -681,18 +417,6 @@
     "confirm_distance_pct": 4.3009,
     "atr_pct": 2.7384,
     "structure_distance_pct": 2.5212,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "THETAUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 5.7279,
-    "confirm_distance_pct": 2.1455,
-    "atr_pct": 4.3242,
-    "structure_distance_pct": 23.6842,
     "htf_trend_matches_bias": true
   },
   {
@@ -720,30 +444,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "ICPUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -3.5279,
-    "confirm_distance_pct": -3.0954,
-    "atr_pct": 2.0428,
-    "structure_distance_pct": 3.7975,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "GALAUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -11.7223,
-    "confirm_distance_pct": -10.0801,
-    "atr_pct": 3.0633,
-    "structure_distance_pct": 1.0611,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "GALAUSDT",
     "timeframe": "8h",
     "bias": "bearish",
@@ -753,18 +453,6 @@
     "confirm_distance_pct": -17.9349,
     "atr_pct": 3.2717,
     "structure_distance_pct": 1.0611,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "SEIUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -11.341,
-    "confirm_distance_pct": -10.9368,
-    "atr_pct": 1.057,
-    "structure_distance_pct": 2.8888,
     "htf_trend_matches_bias": true
   },
   {
@@ -789,30 +477,6 @@
     "confirm_distance_pct": -36.9299,
     "atr_pct": 5.5158,
     "structure_distance_pct": 24.6226,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "DUSKUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -6.8524,
-    "confirm_distance_pct": -6.4916,
-    "atr_pct": 2.4626,
-    "structure_distance_pct": 0.551,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "XTZUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -3.5109,
-    "confirm_distance_pct": -2.1918,
-    "atr_pct": 2.1374,
-    "structure_distance_pct": 10.0403,
     "htf_trend_matches_bias": true
   },
   {
@@ -865,18 +529,6 @@
   },
   {
     "symbol": "ETHUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 8.5032,
-    "confirm_distance_pct": 9.6279,
-    "atr_pct": 1.81,
-    "structure_distance_pct": 4.2915,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ETHUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -925,18 +577,6 @@
   },
   {
     "symbol": "ZECUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 18.2972,
-    "confirm_distance_pct": 19.0987,
-    "atr_pct": 3.6412,
-    "structure_distance_pct": 8.0882,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ZECUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -961,18 +601,6 @@
   },
   {
     "symbol": "WLDUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -13.3337,
-    "confirm_distance_pct": -13.3337,
-    "atr_pct": 3.1335,
-    "structure_distance_pct": 12.5792,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "WLDUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -981,18 +609,6 @@
     "confirm_distance_pct": -17.3486,
     "atr_pct": 4.1311,
     "structure_distance_pct": 12.5792,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "UNIUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 4.9152,
-    "confirm_distance_pct": 8.4945,
-    "atr_pct": 3.2328,
-    "structure_distance_pct": 5.959,
     "htf_trend_matches_bias": true
   },
   {
@@ -1045,18 +661,6 @@
   },
   {
     "symbol": "SUIUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 3.671,
-    "confirm_distance_pct": 2.9786,
-    "atr_pct": 2.0778,
-    "structure_distance_pct": 4.63,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "SUIUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "win",
@@ -1077,30 +681,6 @@
     "confirm_distance_pct": -17.0368,
     "atr_pct": 4.9529,
     "structure_distance_pct": 13.5275,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ENAUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 7.6711,
-    "confirm_distance_pct": 3.169,
-    "atr_pct": 1.9503,
-    "structure_distance_pct": 1.6471,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "LINKUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 8.7844,
-    "confirm_distance_pct": 9.4747,
-    "atr_pct": 1.6387,
-    "structure_distance_pct": 3.06,
     "htf_trend_matches_bias": true
   },
   {
@@ -1129,18 +709,6 @@
   },
   {
     "symbol": "SKLUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -13.5046,
-    "confirm_distance_pct": -7.0906,
-    "atr_pct": 3.5179,
-    "structure_distance_pct": 20.1856,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "SKLUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -1165,18 +733,6 @@
   },
   {
     "symbol": "XLMUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -1.6847,
-    "confirm_distance_pct": -0.6358,
-    "atr_pct": 2.208,
-    "structure_distance_pct": 10.3862,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "XLMUSDT",
     "timeframe": "1d",
     "bias": "bearish",
     "status": "win",
@@ -1197,18 +753,6 @@
     "confirm_distance_pct": -38.1778,
     "atr_pct": 23.5126,
     "structure_distance_pct": 52.4728,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "FILUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 2.5161,
-    "confirm_distance_pct": 3.2919,
-    "atr_pct": 3.2149,
-    "structure_distance_pct": 5.364,
     "htf_trend_matches_bias": true
   },
   {
@@ -1261,18 +805,6 @@
   },
   {
     "symbol": "DOTUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -2.0601,
-    "confirm_distance_pct": -3.4808,
-    "atr_pct": 1.7214,
-    "structure_distance_pct": 5.1008,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "DOTUSDT",
     "timeframe": "1d",
     "bias": "bearish",
     "status": "loss",
@@ -1281,18 +813,6 @@
     "confirm_distance_pct": -23.8458,
     "atr_pct": 5.0284,
     "structure_distance_pct": 5.8824,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "TRUMPUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -6.6555,
-    "confirm_distance_pct": -6.6586,
-    "atr_pct": 1.2613,
-    "structure_distance_pct": 4.9274,
     "htf_trend_matches_bias": true
   },
   {
@@ -1321,18 +841,6 @@
   },
   {
     "symbol": "HBARUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -5.8011,
-    "confirm_distance_pct": -6.1465,
-    "atr_pct": 1.5551,
-    "structure_distance_pct": 3.1711,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "HBARUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -1356,30 +864,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "ASTERUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 0.1685,
-    "confirm_distance_pct": 0.6881,
-    "atr_pct": 0.9451,
-    "structure_distance_pct": 4.8737,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "PUMPUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 14.2778,
-    "confirm_distance_pct": 8.6023,
-    "atr_pct": 4.1187,
-    "structure_distance_pct": 0.6265,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "PUMPUSDT",
     "timeframe": "8h",
     "bias": "bullish",
@@ -1393,18 +877,6 @@
   },
   {
     "symbol": "TIAUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 10.4634,
-    "confirm_distance_pct": 10.4639,
-    "atr_pct": 1.8363,
-    "structure_distance_pct": 6.3755,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "TIAUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -1413,18 +885,6 @@
     "confirm_distance_pct": 12.6176,
     "atr_pct": 2.2254,
     "structure_distance_pct": 6.3755,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "LDOUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 22.5845,
-    "confirm_distance_pct": 22.5845,
-    "atr_pct": 0.6476,
-    "structure_distance_pct": 0.2825,
     "htf_trend_matches_bias": true
   },
   {
@@ -1477,18 +937,6 @@
   },
   {
     "symbol": "FARTCOINUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 0.9881,
-    "confirm_distance_pct": 0.9881,
-    "atr_pct": 1.2579,
-    "structure_distance_pct": 58.5873,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "FARTCOINUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -1497,18 +945,6 @@
     "confirm_distance_pct": 3.147,
     "atr_pct": 1.9822,
     "structure_distance_pct": 58.5873,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "PENGUUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -0.7372,
-    "confirm_distance_pct": -1.9293,
-    "atr_pct": 2.4534,
-    "structure_distance_pct": 9.443,
     "htf_trend_matches_bias": true
   },
   {
@@ -1533,18 +969,6 @@
     "confirm_distance_pct": -25.4897,
     "atr_pct": 5.9693,
     "structure_distance_pct": 10.4518,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ETCUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -2.818,
-    "confirm_distance_pct": -2.3232,
-    "atr_pct": 2.0748,
-    "structure_distance_pct": 3.8849,
     "htf_trend_matches_bias": true
   },
   {
@@ -1585,18 +1009,6 @@
   },
   {
     "symbol": "FETUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -5.9909,
-    "confirm_distance_pct": -6.6762,
-    "atr_pct": 1.7457,
-    "structure_distance_pct": 2.9981,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "FETUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -1617,18 +1029,6 @@
     "confirm_distance_pct": -25.2109,
     "atr_pct": 5.9662,
     "structure_distance_pct": 18.9526,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "JTOUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -17.1799,
-    "confirm_distance_pct": -16.3672,
-    "atr_pct": 3.4671,
-    "structure_distance_pct": 1.1949,
     "htf_trend_matches_bias": true
   },
   {
@@ -1656,30 +1056,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "APTUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -0.7054,
-    "confirm_distance_pct": -0.7269,
-    "atr_pct": 1.3088,
-    "structure_distance_pct": 7.9208,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ANKRUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -3.3015,
-    "confirm_distance_pct": -0.3023,
-    "atr_pct": 3.741,
-    "structure_distance_pct": 10.3064,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "ANKRUSDT",
     "timeframe": "1d",
     "bias": "bearish",
@@ -1689,18 +1065,6 @@
     "confirm_distance_pct": -24.889,
     "atr_pct": 11.5095,
     "structure_distance_pct": 67.5676,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "SKYUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 7.7287,
-    "confirm_distance_pct": 10.6146,
-    "atr_pct": 2.2683,
-    "structure_distance_pct": 13.2833,
     "htf_trend_matches_bias": true
   },
   {
@@ -1725,18 +1089,6 @@
     "confirm_distance_pct": -87.0046,
     "atr_pct": 33.176,
     "structure_distance_pct": 23.9344,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "WIFUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -5.5824,
-    "confirm_distance_pct": -7.4309,
-    "atr_pct": 0.9006,
-    "structure_distance_pct": 7.1429,
     "htf_trend_matches_bias": true
   },
   {
@@ -1777,18 +1129,6 @@
   },
   {
     "symbol": "EIGENUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 1.3071,
-    "confirm_distance_pct": 1.0215,
-    "atr_pct": 0.8096,
-    "structure_distance_pct": 2.0202,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "EIGENUSDT",
     "timeframe": "1d",
     "bias": "bearish",
     "status": "win",
@@ -1797,18 +1137,6 @@
     "confirm_distance_pct": -11.9153,
     "atr_pct": 8.5667,
     "structure_distance_pct": 42.6263,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "OGNUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -6.7876,
-    "confirm_distance_pct": -6.7876,
-    "atr_pct": 0.6852,
-    "structure_distance_pct": 11.5039,
     "htf_trend_matches_bias": true
   },
   {
@@ -1837,18 +1165,6 @@
   },
   {
     "symbol": "ATOMUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -4.1613,
-    "confirm_distance_pct": -4.0073,
-    "atr_pct": 2.2349,
-    "structure_distance_pct": 2.8871,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ATOMUSDT",
     "timeframe": "1w",
     "bias": "bearish",
     "status": "win",
@@ -1861,18 +1177,6 @@
   },
   {
     "symbol": "JUPUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -7.4896,
-    "confirm_distance_pct": -7.4626,
-    "atr_pct": 1.8305,
-    "structure_distance_pct": 10.2446,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "JUPUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -1881,18 +1185,6 @@
     "confirm_distance_pct": -8.4099,
     "atr_pct": 2.8499,
     "structure_distance_pct": 10.2446,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BLURUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -10.9225,
-    "confirm_distance_pct": -10.9225,
-    "atr_pct": 0.8965,
-    "structure_distance_pct": 17.6471,
     "htf_trend_matches_bias": true
   },
   {
@@ -1917,18 +1209,6 @@
     "confirm_distance_pct": -17.3486,
     "atr_pct": 5.9337,
     "structure_distance_pct": 23.5294,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "CHZUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -8.1071,
-    "confirm_distance_pct": -8.1323,
-    "atr_pct": 0.6689,
-    "structure_distance_pct": 2.1583,
     "htf_trend_matches_bias": true
   },
   {
@@ -1993,18 +1273,6 @@
   },
   {
     "symbol": "ALGOUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -3.1588,
-    "confirm_distance_pct": -4.0824,
-    "atr_pct": 1.4511,
-    "structure_distance_pct": 3.4359,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ALGOUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -2029,18 +1297,6 @@
   },
   {
     "symbol": "CAKEUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 3.15,
-    "confirm_distance_pct": 2.8737,
-    "atr_pct": 1.1563,
-    "structure_distance_pct": 6.0455,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "CAKEUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -2049,18 +1305,6 @@
     "confirm_distance_pct": 2.1027,
     "atr_pct": 1.6217,
     "structure_distance_pct": 6.2723,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "RENDERUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -2.3401,
-    "confirm_distance_pct": -3.6584,
-    "atr_pct": 1.4677,
-    "structure_distance_pct": 4.1447,
     "htf_trend_matches_bias": true
   },
   {
@@ -2089,18 +1333,6 @@
   },
   {
     "symbol": "IOTAUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -2.7401,
-    "confirm_distance_pct": -6.2112,
-    "atr_pct": 3.892,
-    "structure_distance_pct": 15.4472,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "IOTAUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -2121,18 +1353,6 @@
     "confirm_distance_pct": -30.08,
     "atr_pct": 8.8403,
     "structure_distance_pct": 16.129,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "VETUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 0.3911,
-    "confirm_distance_pct": 0.6858,
-    "atr_pct": 2.6902,
-    "structure_distance_pct": 8.0109,
     "htf_trend_matches_bias": true
   },
   {
@@ -2209,18 +1429,6 @@
   },
   {
     "symbol": "ZENUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 1.265,
-    "confirm_distance_pct": 1.265,
-    "atr_pct": 1.488,
-    "structure_distance_pct": 6.1176,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ZENUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -2281,18 +1489,6 @@
   },
   {
     "symbol": "BICOUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -15.7559,
-    "confirm_distance_pct": -16.5429,
-    "atr_pct": 1.2538,
-    "structure_distance_pct": 22.7405,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BICOUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "loss",
@@ -2317,18 +1513,6 @@
   },
   {
     "symbol": "AUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 8.6204,
-    "confirm_distance_pct": 10.1008,
-    "atr_pct": 1.7846,
-    "structure_distance_pct": 9.3496,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "AUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -2337,18 +1521,6 @@
     "confirm_distance_pct": 10.6303,
     "atr_pct": 2.3669,
     "structure_distance_pct": 9.3496,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "NEIROUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -6.0388,
-    "confirm_distance_pct": -6.0388,
-    "atr_pct": 0.5447,
-    "structure_distance_pct": 32.4844,
     "htf_trend_matches_bias": true
   },
   {
@@ -2373,30 +1545,6 @@
     "confirm_distance_pct": -24.9129,
     "atr_pct": 7.6822,
     "structure_distance_pct": 32.4844,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "RAREUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 0.381,
-    "confirm_distance_pct": 1.9516,
-    "atr_pct": 1.3124,
-    "structure_distance_pct": 19.5312,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "RVNUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -0.6993,
-    "confirm_distance_pct": -0.7003,
-    "atr_pct": 1.6962,
-    "structure_distance_pct": 6.25,
     "htf_trend_matches_bias": true
   },
   {
@@ -2617,18 +1765,6 @@
   },
   {
     "symbol": "CELOUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -0.3143,
-    "confirm_distance_pct": -0.3143,
-    "atr_pct": 2.0693,
-    "structure_distance_pct": 13.0859,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "CELOUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "loss",
@@ -2653,18 +1789,6 @@
   },
   {
     "symbol": "WAXPUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -16.487,
-    "confirm_distance_pct": -16.3066,
-    "atr_pct": 3.0293,
-    "structure_distance_pct": 2.2099,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "WAXPUSDT",
     "timeframe": "1d",
     "bias": "bearish",
     "status": "loss",
@@ -2673,18 +1797,6 @@
     "confirm_distance_pct": -21.4439,
     "atr_pct": 8.6434,
     "structure_distance_pct": 15.7175,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BANDUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 5.5968,
-    "confirm_distance_pct": 5.5968,
-    "atr_pct": 0.5614,
-    "structure_distance_pct": 5.1765,
     "htf_trend_matches_bias": true
   },
   {
@@ -2809,18 +1921,6 @@
   },
   {
     "symbol": "ROSEUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 3.0049,
-    "confirm_distance_pct": 2.8964,
-    "atr_pct": 2.0814,
-    "structure_distance_pct": 4.9767,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ROSEUSDT",
     "timeframe": "8h",
     "bias": "bullish",
     "status": "loss",
@@ -2841,18 +1941,6 @@
     "confirm_distance_pct": -42.4821,
     "atr_pct": 8.5297,
     "structure_distance_pct": 14.3079,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "NEOUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -5.5342,
-    "confirm_distance_pct": -3.1376,
-    "atr_pct": 2.7809,
-    "structure_distance_pct": 5.1546,
     "htf_trend_matches_bias": true
   },
   {
@@ -2929,18 +2017,6 @@
   },
   {
     "symbol": "AIXBTUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -11.9769,
-    "confirm_distance_pct": -11.9769,
-    "atr_pct": 0.6668,
-    "structure_distance_pct": 16.1111,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "AIXBTUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "loss",
@@ -2985,18 +2061,6 @@
     "confirm_distance_pct": -67.8,
     "atr_pct": 37.5015,
     "structure_distance_pct": 30.3826,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "FLUXUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -12.7791,
-    "confirm_distance_pct": -12.7791,
-    "atr_pct": 1.9811,
-    "structure_distance_pct": 4.4118,
     "htf_trend_matches_bias": true
   },
   {
@@ -3061,18 +2125,6 @@
   },
   {
     "symbol": "IOTXUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -2.9808,
-    "confirm_distance_pct": -2.9764,
-    "atr_pct": 0.931,
-    "structure_distance_pct": 5.6988,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "IOTXUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "win",
@@ -3105,18 +2157,6 @@
     "confirm_distance_pct": -9.9322,
     "atr_pct": 0.5023,
     "structure_distance_pct": 6.7472,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "KSMUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 5.7278,
-    "confirm_distance_pct": 5.4895,
-    "atr_pct": 0.5711,
-    "structure_distance_pct": 41.1268,
     "htf_trend_matches_bias": true
   },
   {
@@ -3169,18 +2209,6 @@
   },
   {
     "symbol": "ONEUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -10.3537,
-    "confirm_distance_pct": -10.3665,
-    "atr_pct": 4.776,
-    "structure_distance_pct": 0.8929,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "ONEUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "loss",
@@ -3201,18 +2229,6 @@
     "confirm_distance_pct": -89.9297,
     "atr_pct": 54.6651,
     "structure_distance_pct": 2.5424,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BATUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -1.5272,
-    "confirm_distance_pct": -1.6062,
-    "atr_pct": 1.3836,
-    "structure_distance_pct": 10.5455,
     "htf_trend_matches_bias": true
   },
   {
@@ -3289,18 +2305,6 @@
   },
   {
     "symbol": "VTHOUSDT",
-    "timeframe": "6h",
-    "bias": "bullish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": 1.1637,
-    "confirm_distance_pct": 0.3271,
-    "atr_pct": 1.8712,
-    "structure_distance_pct": 10.2151,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "VTHOUSDT",
     "timeframe": "1d",
     "bias": "bearish",
     "status": "win",
@@ -3345,18 +2349,6 @@
     "confirm_distance_pct": -15.2116,
     "atr_pct": 1.6524,
     "structure_distance_pct": 16.8815,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "COTIUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -9.0402,
-    "confirm_distance_pct": -9.0758,
-    "atr_pct": 0.5351,
-    "structure_distance_pct": 0.1307,
     "htf_trend_matches_bias": true
   },
   {
@@ -3421,18 +2413,6 @@
   },
   {
     "symbol": "TOSHIUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -7.9687,
-    "confirm_distance_pct": -7.9699,
-    "atr_pct": 1.5203,
-    "structure_distance_pct": 3.8068,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "TOSHIUSDT",
     "timeframe": "8h",
     "bias": "bearish",
     "status": "loss",
@@ -3489,18 +2469,6 @@
     "confirm_distance_pct": -12.2886,
     "atr_pct": 2.15,
     "structure_distance_pct": 24.7685,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "MEWUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -18.3193,
-    "confirm_distance_pct": -18.3193,
-    "atr_pct": 0.6648,
-    "structure_distance_pct": 19.3939,
     "htf_trend_matches_bias": true
   },
   {
@@ -3573,18 +2541,6 @@
     "confirm_distance_pct": -41.1835,
     "atr_pct": 3.2943,
     "structure_distance_pct": 40.4967,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "CELRUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-16T18:03:07.428173",
-    "vwap_distance_pct": -11.4012,
-    "confirm_distance_pct": -11.4012,
-    "atr_pct": 0.8003,
-    "structure_distance_pct": 0.5858,
     "htf_trend_matches_bias": true
   },
   {
@@ -3859,7 +2815,7 @@
     "logged_at": "2026-07-17T17:21:11.130231",
     "vwap_distance_pct": -5.757,
     "confirm_distance_pct": -5.8096,
-    "atr_pct": 1.6089,
+    "atr_pct": 1.6088,
     "structure_distance_pct": 0.4785,
     "htf_trend_matches_bias": true
   },
@@ -3871,7 +2827,7 @@
     "logged_at": "2026-07-17T17:21:11.130231",
     "vwap_distance_pct": -0.9673,
     "confirm_distance_pct": -1.4604,
-    "atr_pct": 1.8764,
+    "atr_pct": 1.8765,
     "structure_distance_pct": 3.358,
     "htf_trend_matches_bias": true
   },
@@ -3907,7 +2863,7 @@
     "logged_at": "2026-07-19T18:40:43.397621",
     "vwap_distance_pct": -14.8675,
     "confirm_distance_pct": -14.8675,
-    "atr_pct": 0.5152,
+    "atr_pct": 0.4948,
     "structure_distance_pct": 22.7405,
     "htf_trend_matches_bias": true
   },
@@ -3955,7 +2911,7 @@
     "logged_at": "2026-07-20T04:12:59.663649",
     "vwap_distance_pct": -7.3699,
     "confirm_distance_pct": -6.5904,
-    "atr_pct": 1.5623,
+    "atr_pct": 1.5627,
     "structure_distance_pct": 4.4041,
     "htf_trend_matches_bias": true
   },
@@ -3991,7 +2947,7 @@
     "logged_at": "2026-07-20T12:56:58.191951",
     "vwap_distance_pct": -11.6173,
     "confirm_distance_pct": -11.6173,
-    "atr_pct": 0.5098,
+    "atr_pct": 0.5096,
     "structure_distance_pct": 0.0,
     "htf_trend_matches_bias": true
   },
@@ -4015,7 +2971,7 @@
     "logged_at": "2026-07-20T23:09:07.072757",
     "vwap_distance_pct": -2.4403,
     "confirm_distance_pct": -4.3893,
-    "atr_pct": 1.7531,
+    "atr_pct": 1.7533,
     "structure_distance_pct": 10.4004,
     "htf_trend_matches_bias": true
   },
