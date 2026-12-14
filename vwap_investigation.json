@@ -2760,30 +2760,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "GUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-17T10:55:57.829080",
-    "vwap_distance_pct": -3.3708,
-    "confirm_distance_pct": -3.1053,
-    "atr_pct": 0.928,
-    "structure_distance_pct": 8.7719,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "CTSIUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-17T10:55:57.829080",
-    "vwap_distance_pct": -4.4152,
-    "confirm_distance_pct": -4.4152,
-    "atr_pct": 0.8122,
-    "structure_distance_pct": 2.5997,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "ASTERUSDT",
     "timeframe": "8h",
     "bias": "bearish",
@@ -2805,30 +2781,6 @@
     "confirm_distance_pct": -12.2599,
     "atr_pct": 0.6344,
     "structure_distance_pct": 0.5113,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "RENDERUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-17T17:21:11.130231",
-    "vwap_distance_pct": -5.757,
-    "confirm_distance_pct": -5.8096,
-    "atr_pct": 1.6088,
-    "structure_distance_pct": 0.4785,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "AVAXUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-17T17:21:11.130231",
-    "vwap_distance_pct": -0.9673,
-    "confirm_distance_pct": -1.4604,
-    "atr_pct": 1.8765,
-    "structure_distance_pct": 3.358,
     "htf_trend_matches_bias": true
   },
   {
@@ -2887,7 +2839,7 @@
     "logged_at": "2026-07-20T00:18:55.376564",
     "vwap_distance_pct": -4.8256,
     "confirm_distance_pct": -4.8256,
-    "atr_pct": 0.5097,
+    "atr_pct": 0.5095,
     "structure_distance_pct": 11.4733,
     "htf_trend_matches_bias": true
   },
@@ -2911,7 +2863,7 @@
     "logged_at": "2026-07-20T04:12:59.663649",
     "vwap_distance_pct": -7.3699,
     "confirm_distance_pct": -6.5904,
-    "atr_pct": 1.5627,
+    "atr_pct": 1.5619,
     "structure_distance_pct": 4.4041,
     "htf_trend_matches_bias": true
   },
@@ -2971,7 +2923,7 @@
     "logged_at": "2026-07-20T23:09:07.072757",
     "vwap_distance_pct": -2.4403,
     "confirm_distance_pct": -4.3893,
-    "atr_pct": 1.7533,
+    "atr_pct": 1.753,
     "structure_distance_pct": 10.4004,
     "htf_trend_matches_bias": true
   },
