@@ -1639,7 +1639,7 @@
     "logged_at": "2026-07-16T18:03:07.428173",
     "vwap_distance_pct": 3.2431,
     "confirm_distance_pct": 2.1993,
-    "atr_pct": 0.9952,
+    "atr_pct": 0.9951,
     "structure_distance_pct": 23.4961,
     "htf_trend_matches_bias": true
   },
@@ -2784,18 +2784,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "OGNUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-19T17:42:48.486704",
-    "vwap_distance_pct": -1.3858,
-    "confirm_distance_pct": -1.3858,
-    "atr_pct": 0.5065,
-    "structure_distance_pct": 15.3582,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "WIFUSDT",
     "timeframe": "6h",
     "bias": "bearish",
@@ -2815,7 +2803,7 @@
     "logged_at": "2026-07-19T18:40:43.397621",
     "vwap_distance_pct": -14.8675,
     "confirm_distance_pct": -14.8675,
-    "atr_pct": 0.4948,
+    "atr_pct": 0.4844,
     "structure_distance_pct": 22.7405,
     "htf_trend_matches_bias": true
   },
@@ -2839,7 +2827,7 @@
     "logged_at": "2026-07-20T00:18:55.376564",
     "vwap_distance_pct": -4.8256,
     "confirm_distance_pct": -4.8256,
-    "atr_pct": 0.5088,
+    "atr_pct": 0.5114,
     "structure_distance_pct": 11.4733,
     "htf_trend_matches_bias": true
   },
@@ -2863,7 +2851,7 @@
     "logged_at": "2026-07-20T04:12:59.663649",
     "vwap_distance_pct": -7.3699,
     "confirm_distance_pct": -6.5904,
-    "atr_pct": 1.5626,
+    "atr_pct": 1.564,
     "structure_distance_pct": 4.4041,
     "htf_trend_matches_bias": true
   },
@@ -2923,7 +2911,7 @@
     "logged_at": "2026-07-20T23:09:07.072757",
     "vwap_distance_pct": -2.4403,
     "confirm_distance_pct": -4.3893,
-    "atr_pct": 1.7529,
+    "atr_pct": 1.755,
     "structure_distance_pct": 10.4004,
     "htf_trend_matches_bias": true
   },
@@ -5023,7 +5011,7 @@
     "logged_at": "2026-09-14T18:48:26.890796",
     "vwap_distance_pct": -1.0459,
     "confirm_distance_pct": -1.0459,
-    "atr_pct": 0.3492,
+    "atr_pct": 0.3491,
     "structure_distance_pct": 10.1064,
     "htf_trend_matches_bias": true
   },
