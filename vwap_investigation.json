@@ -2784,30 +2784,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "WIFUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-19T18:40:43.397621",
-    "vwap_distance_pct": -6.247,
-    "confirm_distance_pct": -6.8612,
-    "atr_pct": 0.4996,
-    "structure_distance_pct": 2.6144,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BICOUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-19T18:40:43.397621",
-    "vwap_distance_pct": -14.8675,
-    "confirm_distance_pct": -14.8675,
-    "atr_pct": 0.4844,
-    "structure_distance_pct": 22.7405,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "SNXUSDT",
     "timeframe": "8h",
     "bias": "bearish",
@@ -2820,18 +2796,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "SUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-20T00:18:55.376564",
-    "vwap_distance_pct": -4.8256,
-    "confirm_distance_pct": -4.8256,
-    "atr_pct": 0.5114,
-    "structure_distance_pct": 11.4733,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "POPCATUSDT",
     "timeframe": "8h",
     "bias": "bearish",
@@ -2841,18 +2805,6 @@
     "confirm_distance_pct": -17.4236,
     "atr_pct": 0.5014,
     "structure_distance_pct": 0.0,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BATUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-20T04:12:59.663649",
-    "vwap_distance_pct": -7.3699,
-    "confirm_distance_pct": -6.5904,
-    "atr_pct": 1.564,
-    "structure_distance_pct": 4.4041,
     "htf_trend_matches_bias": true
   },
   {
@@ -2911,7 +2863,7 @@
     "logged_at": "2026-07-20T23:09:07.072757",
     "vwap_distance_pct": -2.4403,
     "confirm_distance_pct": -4.3893,
-    "atr_pct": 1.755,
+    "atr_pct": 1.7529,
     "structure_distance_pct": 10.4004,
     "htf_trend_matches_bias": true
   },
