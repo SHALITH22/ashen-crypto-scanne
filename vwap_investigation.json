@@ -2832,18 +2832,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "IOSTUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-07-20T12:56:58.191951",
-    "vwap_distance_pct": -11.6173,
-    "confirm_distance_pct": -11.6173,
-    "atr_pct": 0.5096,
-    "structure_distance_pct": 0.0,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "DOTUSDT",
     "timeframe": "8h",
     "bias": "bearish",
@@ -2853,18 +2841,6 @@
     "confirm_distance_pct": -7.204,
     "atr_pct": 2.001,
     "structure_distance_pct": 0.9852,
-    "htf_trend_matches_bias": true
-  },
-  {
-    "symbol": "BCHUSDT",
-    "timeframe": "6h",
-    "bias": "bearish",
-    "status": "loss",
-    "logged_at": "2026-07-20T23:09:07.072757",
-    "vwap_distance_pct": -2.4403,
-    "confirm_distance_pct": -4.3893,
-    "atr_pct": 1.7529,
-    "structure_distance_pct": 10.4004,
     "htf_trend_matches_bias": true
   },
   {
