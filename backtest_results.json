@@ -4,452 +4,452 @@
     10,
     20
   ],
-  "n_signals": 904554,
+  "n_signals": 899169,
   "summary": {
     "ALL/bearish": {
-      "signals": 596662,
+      "signals": 584870,
       "h5": {
-        "win_rate": 0.376,
-        "avg_ret_pct": 0.589
+        "win_rate": 0.377,
+        "avg_ret_pct": 0.608
       },
       "h10": {
         "win_rate": 0.426,
-        "avg_ret_pct": 0.599
+        "avg_ret_pct": 0.656
       },
       "h20": {
         "win_rate": 0.481,
-        "avg_ret_pct": 0.402
+        "avg_ret_pct": 0.458
       }
     },
     "ALL/bullish": {
-      "signals": 307892,
+      "signals": 314299,
       "h5": {
-        "win_rate": 0.331,
-        "avg_ret_pct": -0.63
+        "win_rate": 0.329,
+        "avg_ret_pct": -0.602
       },
       "h10": {
-        "win_rate": 0.347,
-        "avg_ret_pct": -0.902
+        "win_rate": 0.345,
+        "avg_ret_pct": -0.862
       },
       "h20": {
-        "win_rate": 0.353,
-        "avg_ret_pct": -1.133
+        "win_rate": 0.348,
+        "avg_ret_pct": -1.125
       }
     },
     "ascending_triangle/bullish": {
-      "signals": 6233,
+      "signals": 6410,
       "h5": {
-        "win_rate": 0.392,
-        "avg_ret_pct": 0.021
+        "win_rate": 0.386,
+        "avg_ret_pct": -0.002
       },
       "h10": {
-        "win_rate": 0.416,
-        "avg_ret_pct": -0.26
+        "win_rate": 0.412,
+        "avg_ret_pct": -0.31
       },
       "h20": {
-        "win_rate": 0.405,
-        "avg_ret_pct": -0.895
+        "win_rate": 0.396,
+        "avg_ret_pct": -0.888
       }
     },
     "bear_flag/bearish": {
-      "signals": 3725,
+      "signals": 3685,
       "h5": {
-        "win_rate": 0.42,
-        "avg_ret_pct": 1.681
+        "win_rate": 0.423,
+        "avg_ret_pct": 1.58
       },
       "h10": {
-        "win_rate": 0.468,
-        "avg_ret_pct": 1.25
+        "win_rate": 0.471,
+        "avg_ret_pct": 1.006
       },
       "h20": {
-        "win_rate": 0.517,
-        "avg_ret_pct": 1.571
+        "win_rate": 0.522,
+        "avg_ret_pct": 1.341
       }
     },
     "bear_pennant/bearish": {
-      "signals": 1593,
+      "signals": 1572,
       "h5": {
-        "win_rate": 0.426,
-        "avg_ret_pct": 2.162
+        "win_rate": 0.427,
+        "avg_ret_pct": 2.191
       },
       "h10": {
-        "win_rate": 0.502,
-        "avg_ret_pct": 1.342
+        "win_rate": 0.509,
+        "avg_ret_pct": 1.324
       },
       "h20": {
-        "win_rate": 0.564,
-        "avg_ret_pct": 1.876
+        "win_rate": 0.571,
+        "avg_ret_pct": 1.882
       }
     },
     "bull_flag/bullish": {
-      "signals": 1696,
+      "signals": 1721,
       "h5": {
-        "win_rate": 0.366,
-        "avg_ret_pct": -0.367
+        "win_rate": 0.369,
+        "avg_ret_pct": -0.329
       },
       "h10": {
-        "win_rate": 0.34,
-        "avg_ret_pct": -0.972
+        "win_rate": 0.339,
+        "avg_ret_pct": -0.804
       },
       "h20": {
-        "win_rate": 0.386,
-        "avg_ret_pct": -0.167
+        "win_rate": 0.382,
+        "avg_ret_pct": -0.282
       }
     },
     "bull_pennant/bullish": {
-      "signals": 617,
+      "signals": 631,
       "h5": {
-        "win_rate": 0.376,
-        "avg_ret_pct": -0.26
+        "win_rate": 0.379,
+        "avg_ret_pct": -0.176
       },
       "h10": {
-        "win_rate": 0.34,
-        "avg_ret_pct": -0.588
+        "win_rate": 0.345,
+        "avg_ret_pct": -0.614
       },
       "h20": {
-        "win_rate": 0.373,
-        "avg_ret_pct": -2.507
+        "win_rate": 0.368,
+        "avg_ret_pct": -2.428
       }
     },
     "descending_triangle/bearish": {
-      "signals": 7172,
+      "signals": 7158,
       "h5": {
-        "win_rate": 0.466,
-        "avg_ret_pct": -0.004
+        "win_rate": 0.461,
+        "avg_ret_pct": 0.016
       },
       "h10": {
-        "win_rate": 0.521,
-        "avg_ret_pct": -0.11
+        "win_rate": 0.513,
+        "avg_ret_pct": -0.032
       },
       "h20": {
-        "win_rate": 0.561,
-        "avg_ret_pct": -0.366
+        "win_rate": 0.553,
+        "avg_ret_pct": -0.274
       }
     },
     "double_bottom/bullish": {
-      "signals": 2946,
+      "signals": 2943,
       "h5": {
-        "win_rate": 0.385,
-        "avg_ret_pct": -1.031
+        "win_rate": 0.393,
+        "avg_ret_pct": -0.967
       },
       "h10": {
-        "win_rate": 0.374,
-        "avg_ret_pct": -1.324
+        "win_rate": 0.379,
+        "avg_ret_pct": -1.267
       },
       "h20": {
-        "win_rate": 0.361,
-        "avg_ret_pct": -1.477
+        "win_rate": 0.368,
+        "avg_ret_pct": -1.488
       }
     },
     "double_top/bearish": {
-      "signals": 3882,
+      "signals": 3834,
       "h5": {
-        "win_rate": 0.494,
-        "avg_ret_pct": 0.54
+        "win_rate": 0.496,
+        "avg_ret_pct": 0.491
       },
       "h10": {
         "win_rate": 0.508,
-        "avg_ret_pct": 0.37
+        "avg_ret_pct": 0.356
       },
       "h20": {
-        "win_rate": 0.567,
-        "avg_ret_pct": -0.173
+        "win_rate": 0.566,
+        "avg_ret_pct": -0.244
       }
     },
     "ema_cross/bearish": {
-      "signals": 6814,
+      "signals": 6853,
       "h5": {
-        "win_rate": 0.357,
-        "avg_ret_pct": 2.164
+        "win_rate": 0.352,
+        "avg_ret_pct": 2.071
       },
       "h10": {
-        "win_rate": 0.389,
-        "avg_ret_pct": 2.723
+        "win_rate": 0.385,
+        "avg_ret_pct": 2.652
       },
       "h20": {
-        "win_rate": 0.463,
-        "avg_ret_pct": 2.381
+        "win_rate": 0.457,
+        "avg_ret_pct": 2.263
       }
     },
     "ema_cross/bullish": {
-      "signals": 6770,
+      "signals": 6787,
       "h5": {
-        "win_rate": 0.296,
-        "avg_ret_pct": -1.808
+        "win_rate": 0.297,
+        "avg_ret_pct": -1.879
       },
       "h10": {
-        "win_rate": 0.326,
-        "avg_ret_pct": -2.22
+        "win_rate": 0.325,
+        "avg_ret_pct": -2.33
       },
       "h20": {
-        "win_rate": 0.333,
-        "avg_ret_pct": -2.201
+        "win_rate": 0.331,
+        "avg_ret_pct": -2.351
       }
     },
     "ema_stack/bearish": {
-      "signals": 345195,
+      "signals": 334131,
       "h5": {
         "win_rate": 0.32,
-        "avg_ret_pct": 0.584
+        "avg_ret_pct": 0.624
       },
       "h10": {
-        "win_rate": 0.376,
-        "avg_ret_pct": 0.628
+        "win_rate": 0.373,
+        "avg_ret_pct": 0.726
       },
       "h20": {
-        "win_rate": 0.438,
-        "avg_ret_pct": 0.484
+        "win_rate": 0.437,
+        "avg_ret_pct": 0.606
       }
     },
     "ema_stack/bullish": {
-      "signals": 119766,
+      "signals": 126158,
       "h5": {
-        "win_rate": 0.25,
-        "avg_ret_pct": -0.651
+        "win_rate": 0.246,
+        "avg_ret_pct": -0.581
       },
       "h10": {
-        "win_rate": 0.277,
-        "avg_ret_pct": -0.93
+        "win_rate": 0.27,
+        "avg_ret_pct": -0.835
       },
       "h20": {
-        "win_rate": 0.302,
-        "avg_ret_pct": -1.13
+        "win_rate": 0.291,
+        "avg_ret_pct": -1.056
       }
     },
     "engulfing/bearish": {
-      "signals": 12056,
+      "signals": 12019,
       "h5": {
-        "win_rate": 0.514,
-        "avg_ret_pct": 0.36
+        "win_rate": 0.517,
+        "avg_ret_pct": 0.348
       },
       "h10": {
-        "win_rate": 0.543,
-        "avg_ret_pct": 0.165
+        "win_rate": 0.541,
+        "avg_ret_pct": 0.221
       },
       "h20": {
         "win_rate": 0.581,
-        "avg_ret_pct": -0.323
+        "avg_ret_pct": -0.418
       }
     },
     "engulfing/bullish": {
-      "signals": 11209,
+      "signals": 11188,
       "h5": {
-        "win_rate": 0.41,
-        "avg_ret_pct": -0.681
+        "win_rate": 0.412,
+        "avg_ret_pct": -0.667
       },
       "h10": {
-        "win_rate": 0.401,
-        "avg_ret_pct": -1.042
+        "win_rate": 0.4,
+        "avg_ret_pct": -1.025
       },
       "h20": {
-        "win_rate": 0.385,
-        "avg_ret_pct": -1.141
+        "win_rate": 0.389,
+        "avg_ret_pct": -1.15
       }
     },
     "hammer/bullish": {
-      "signals": 7755,
+      "signals": 7675,
       "h5": {
         "win_rate": 0.43,
-        "avg_ret_pct": -0.739
+        "avg_ret_pct": -0.717
       },
       "h10": {
-        "win_rate": 0.421,
-        "avg_ret_pct": -1.089
+        "win_rate": 0.42,
+        "avg_ret_pct": -1.099
       },
       "h20": {
-        "win_rate": 0.385,
-        "avg_ret_pct": -1.968
+        "win_rate": 0.383,
+        "avg_ret_pct": -2.064
       }
     },
     "head_and_shoulders/bearish": {
-      "signals": 614,
+      "signals": 622,
       "h5": {
-        "win_rate": 0.498,
-        "avg_ret_pct": 0.34
+        "win_rate": 0.492,
+        "avg_ret_pct": 0.403
       },
       "h10": {
-        "win_rate": 0.521,
-        "avg_ret_pct": 0.177
+        "win_rate": 0.513,
+        "avg_ret_pct": 0.241
       },
       "h20": {
-        "win_rate": 0.534,
-        "avg_ret_pct": -0.238
+        "win_rate": 0.531,
+        "avg_ret_pct": -0.368
       }
     },
     "inverse_head_and_shoulders/bullish": {
-      "signals": 526,
+      "signals": 524,
       "h5": {
-        "win_rate": 0.397,
-        "avg_ret_pct": -0.595
+        "win_rate": 0.401,
+        "avg_ret_pct": -0.515
       },
       "h10": {
-        "win_rate": 0.411,
-        "avg_ret_pct": -0.737
+        "win_rate": 0.406,
+        "avg_ret_pct": -0.736
       },
       "h20": {
-        "win_rate": 0.365,
-        "avg_ret_pct": -1.501
+        "win_rate": 0.357,
+        "avg_ret_pct": -1.645
       }
     },
     "qqe_cross/bearish": {
-      "signals": 19177,
+      "signals": 19096,
       "h5": {
-        "win_rate": 0.394,
-        "avg_ret_pct": 1.574
+        "win_rate": 0.396,
+        "avg_ret_pct": 1.596
       },
       "h10": {
         "win_rate": 0.448,
-        "avg_ret_pct": 1.675
+        "avg_ret_pct": 1.712
       },
       "h20": {
-        "win_rate": 0.505,
-        "avg_ret_pct": 1.312
+        "win_rate": 0.508,
+        "avg_ret_pct": 1.242
       }
     },
     "qqe_cross/bullish": {
-      "signals": 19170,
+      "signals": 19018,
       "h5": {
-        "win_rate": 0.329,
-        "avg_ret_pct": -1.318
+        "win_rate": 0.333,
+        "avg_ret_pct": -1.321
       },
       "h10": {
-        "win_rate": 0.343,
-        "avg_ret_pct": -1.778
+        "win_rate": 0.348,
+        "avg_ret_pct": -1.789
       },
       "h20": {
-        "win_rate": 0.353,
-        "avg_ret_pct": -1.955
+        "win_rate": 0.354,
+        "avg_ret_pct": -2.029
       }
     },
     "rising_wedge/bearish": {
-      "signals": 37427,
+      "signals": 37985,
       "h5": {
-        "win_rate": 0.524,
-        "avg_ret_pct": -0.069
+        "win_rate": 0.527,
+        "avg_ret_pct": -0.094
       },
       "h10": {
-        "win_rate": 0.559,
-        "avg_ret_pct": -0.107
+        "win_rate": 0.561,
+        "avg_ret_pct": -0.115
       },
       "h20": {
-        "win_rate": 0.583,
-        "avg_ret_pct": -0.579
+        "win_rate": 0.585,
+        "avg_ret_pct": -0.63
       }
     },
     "rsi_divergence/bearish": {
-      "signals": 4920,
+      "signals": 4861,
       "h5": {
-        "win_rate": 0.48,
-        "avg_ret_pct": 1.077
+        "win_rate": 0.485,
+        "avg_ret_pct": 0.917
       },
       "h10": {
-        "win_rate": 0.508,
-        "avg_ret_pct": 1.116
+        "win_rate": 0.517,
+        "avg_ret_pct": 0.944
       },
       "h20": {
-        "win_rate": 0.53,
-        "avg_ret_pct": 0.811
+        "win_rate": 0.536,
+        "avg_ret_pct": 0.652
       }
     },
     "rsi_divergence/bullish": {
-      "signals": 5863,
+      "signals": 5607,
       "h5": {
-        "win_rate": 0.421,
-        "avg_ret_pct": -0.132
+        "win_rate": 0.418,
+        "avg_ret_pct": -0.126
       },
       "h10": {
-        "win_rate": 0.43,
-        "avg_ret_pct": -0.691
+        "win_rate": 0.434,
+        "avg_ret_pct": -0.561
       },
       "h20": {
-        "win_rate": 0.425,
-        "avg_ret_pct": -1.366
+        "win_rate": 0.426,
+        "avg_ret_pct": -1.307
       }
     },
     "shooting_star/bearish": {
-      "signals": 6866,
+      "signals": 6818,
       "h5": {
-        "win_rate": 0.524,
-        "avg_ret_pct": 0.145
+        "win_rate": 0.526,
+        "avg_ret_pct": 0.137
       },
       "h10": {
-        "win_rate": 0.554,
-        "avg_ret_pct": -0.005
+        "win_rate": 0.555,
+        "avg_ret_pct": -0.027
       },
       "h20": {
-        "win_rate": 0.589,
-        "avg_ret_pct": -0.735
+        "win_rate": 0.586,
+        "avg_ret_pct": -0.811
       }
     },
     "sr_break/bearish": {
-      "signals": 53728,
+      "signals": 53540,
       "h5": {
         "win_rate": 0.434,
         "avg_ret_pct": 1.085
       },
       "h10": {
-        "win_rate": 0.479,
-        "avg_ret_pct": 1.089
+        "win_rate": 0.477,
+        "avg_ret_pct": 1.096
       },
       "h20": {
-        "win_rate": 0.525,
-        "avg_ret_pct": 0.951
+        "win_rate": 0.521,
+        "avg_ret_pct": 0.957
       }
     },
     "sr_break/bullish": {
-      "signals": 49790,
+      "signals": 49816,
       "h5": {
-        "win_rate": 0.365,
-        "avg_ret_pct": -1.025
+        "win_rate": 0.368,
+        "avg_ret_pct": -1.028
       },
       "h10": {
-        "win_rate": 0.373,
-        "avg_ret_pct": -1.258
+        "win_rate": 0.376,
+        "avg_ret_pct": -1.247
       },
       "h20": {
         "win_rate": 0.374,
-        "avg_ret_pct": -1.229
+        "avg_ret_pct": -1.256
       }
     },
     "stochrsi/bearish": {
-      "signals": 39461,
+      "signals": 39060,
       "h5": {
         "win_rate": 0.483,
-        "avg_ret_pct": -0.49
+        "avg_ret_pct": -0.481
       },
       "h10": {
-        "win_rate": 0.534,
-        "avg_ret_pct": -0.701
+        "win_rate": 0.53,
+        "avg_ret_pct": -0.648
       },
       "h20": {
-        "win_rate": 0.569,
-        "avg_ret_pct": -0.979
+        "win_rate": 0.57,
+        "avg_ret_pct": -0.98
       }
     },
     "stochrsi/bullish": {
-      "signals": 44058,
+      "signals": 44474,
       "h5": {
-        "win_rate": 0.412,
-        "avg_ret_pct": 0.347
+        "win_rate": 0.415,
+        "avg_ret_pct": 0.379
       },
       "h10": {
-        "win_rate": 0.43,
-        "avg_ret_pct": 0.131
+        "win_rate": 0.435,
+        "avg_ret_pct": 0.158
       },
       "h20": {
-        "win_rate": 0.415,
-        "avg_ret_pct": -0.432
+        "win_rate": 0.42,
+        "avg_ret_pct": -0.43
       }
     },
     "volume_spike/bearish": {
-      "signals": 54032,
+      "signals": 53636,
       "h5": {
-        "win_rate": 0.399,
-        "avg_ret_pct": 0.85
+        "win_rate": 0.4,
+        "avg_ret_pct": 0.847
       },
       "h10": {
-        "win_rate": 0.449,
-        "avg_ret_pct": 0.89
+        "win_rate": 0.45,
+        "avg_ret_pct": 0.879
       },
       "h20": {
         "win_rate": 0.507,
@@ -457,18 +457,18 @@
       }
     },
     "volume_spike/bullish": {
-      "signals": 31493,
+      "signals": 31347,
       "h5": {
         "win_rate": 0.391,
-        "avg_ret_pct": -0.783
+        "avg_ret_pct": -0.834
       },
       "h10": {
         "win_rate": 0.397,
-        "avg_ret_pct": -0.896
+        "avg_ret_pct": -0.954
       },
       "h20": {
-        "win_rate": 0.387,
-        "avg_ret_pct": -1.029
+        "win_rate": 0.384,
+        "avg_ret_pct": -1.122
       }
     }
   }
