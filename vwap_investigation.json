@@ -4932,18 +4932,6 @@
     "htf_trend_matches_bias": true
   },
   {
-    "symbol": "GASUSDT",
-    "timeframe": "4h",
-    "bias": "bearish",
-    "status": "win",
-    "logged_at": "2026-09-18T05:14:53.791329",
-    "vwap_distance_pct": -7.1734,
-    "confirm_distance_pct": -7.1734,
-    "atr_pct": 0.4996,
-    "structure_distance_pct": 7.3913,
-    "htf_trend_matches_bias": true
-  },
-  {
     "symbol": "LDOUSDT",
     "timeframe": "8h",
     "bias": "bearish",
