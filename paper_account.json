@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T00:35:40.452821",
+  "generated_at": "2026-12-31T07:24:46.832674",
   "starting_balance": 1000.0,
   "risk_pct": 1.0,
-  "balance": -0.52,
+  "balance": -0.46,
   "peak_balance": 1175.84,
   "max_drawdown_pct": 100.07,
   "total_return_pct": -100.05,
-  "trades_closed": 2721,
-  "trades_currently_open": 13,
-  "open_risk_dollars": -0.07,
+  "trades_closed": 2732,
+  "trades_currently_open": 2,
+  "open_risk_dollars": -0.01,
   "open_risk_pct_of_balance": 0.0
 }
