@@ -1639,7 +1639,7 @@
     "logged_at": "2026-07-16T18:03:07.428173",
     "vwap_distance_pct": 3.2431,
     "confirm_distance_pct": 2.1993,
-    "atr_pct": 0.9951,
+    "atr_pct": 0.9952,
     "structure_distance_pct": 23.4961,
     "htf_trend_matches_bias": true
   },
@@ -2215,7 +2215,7 @@
     "logged_at": "2026-07-16T18:03:07.428173",
     "vwap_distance_pct": -13.6056,
     "confirm_distance_pct": -12.3763,
-    "atr_pct": 5.2272,
+    "atr_pct": 5.2271,
     "structure_distance_pct": 0.8929,
     "htf_trend_matches_bias": true
   },
@@ -2827,7 +2827,7 @@
     "logged_at": "2026-07-20T10:31:33.082867",
     "vwap_distance_pct": -3.2546,
     "confirm_distance_pct": -3.2546,
-    "atr_pct": 0.5138,
+    "atr_pct": 0.5137,
     "structure_distance_pct": 4.7106,
     "htf_trend_matches_bias": true
   },
