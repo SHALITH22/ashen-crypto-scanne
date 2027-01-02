@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:55:36.454038",
+  "generated_at": "2027-01-02T05:53:42.696499",
   "starting_balance": 1000.0,
   "risk_pct": 1.0,
   "balance": -0.46,
@@ -7,7 +7,7 @@
   "max_drawdown_pct": 100.07,
   "total_return_pct": -100.05,
   "trades_closed": 2733,
-  "trades_currently_open": 1,
-  "open_risk_dollars": -0.01,
+  "trades_currently_open": 11,
+  "open_risk_dollars": -0.05,
   "open_risk_pct_of_balance": 0.0
 }
